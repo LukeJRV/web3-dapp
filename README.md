@@ -1,19 +1,13 @@
-<<<<<<< HEAD
-# web3-dapp
--✦- Work In Progress -✦-
--✦- / / / -✦-
-=======
-# Web3-Dapp Project
+# Web3 dApp
 
-This project demonstrates a basic Hardhat use case. It comes with a sample contract, a test for that contract, and a Hardhat Ignition module that deploys that contract.
+A beginner-friendly Ethereum dApp built with Hardhat and Solidity to practise writing, testing, and deploying smart contracts.
 
-Try running some of the following tasks:
+## What's Inside
+- Sample smart contract (`contracts/`)
+- Automated test suite (`test/`)
+- Deployment module (`ignition/modules/`)
 
-```shell
-npx hardhat help
+## How to Run Locally
+```bash
+npm install
 npx hardhat test
-REPORT_GAS=true npx hardhat test
-npx hardhat node
-npx hardhat ignition deploy ./ignition/modules/Lock.js
-```
->>>>>>> bf291828 (Add .gitignore to exclude unnecessary files)
